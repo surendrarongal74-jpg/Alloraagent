@@ -1,0 +1,15 @@
+[workspace]
+resolver = "3"
+members = [
+    "text-rs",
+    "passkey-rs",
+    "locale-rs",
+    "context-rs",
+    "ids-rs",
+    "bounded-event-rs",
+    "mermaid-rs",
+    "personal-calendar-rs",
+]
+
+[profile.release]
+lto = true
