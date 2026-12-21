@@ -1,0 +1,36 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "packages/adapters/src/providers/agent-cli/opencode/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "opencode-rs",
+  "exports": [
+    {
+      "name": "openCodeConfig",
+      "file": "packages/adapters/src/providers/agent-cli/opencode/opencode-agent.ts",
+      "line": 23,
+      "params": [
+        {
+          "name": "instructions",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "toolServer",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "unknown",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

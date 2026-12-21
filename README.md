@@ -38,6 +38,9 @@ front door that is still to come.
 | personal-calendar-rs | packages/contracts/src/personal-calendar/ | 41/41 |
 | redaction-rs | packages/logging/src/redaction.ts | 1587/1587 |
 | deployment-rs | packages/core/src/deployment/ | 7235/7235 |
+| meetings-rs | packages/core/src/meetings/ (showCalendarStatusRetry) | 57/57 |
+| opencode-rs | packages/adapters/src/providers/agent-cli/opencode/ (openCodeConfig) | 262/262 |
+| social-presentation-rs | packages/auth/src/social-presentation.ts | 223/223 |
 
 ## What is left
 

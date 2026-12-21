@@ -1,0 +1,30 @@
+{"fn": "openCodeConfig", "args": ["You are Pip.", "rakazo"]}
+{"fn": "openCodeConfig", "args": ["You are Pip.", "allora"]}
+{"fn": "openCodeConfig", "args": ["You are Pip.", "rakazo-tools"]}
+{"fn": "openCodeConfig", "args": ["You are Pip.", "mcp"]}
+{"fn": "openCodeConfig", "args": ["You are Pip.", ""]}
+{"fn": "openCodeConfig", "args": ["You are Pip.", "123"]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", "rakazo"]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", "allora"]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", "rakazo-tools"]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", "mcp"]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", ""]}
+{"fn": "openCodeConfig", "args": ["You are Pip, a helpful assistant for the Rakazo workspace.\nAnswer briefly.\n\nUse tools when needed.", "123"]}
+{"fn": "openCodeConfig", "args": ["", "rakazo"]}
+{"fn": "openCodeConfig", "args": ["", "allora"]}
+{"fn": "openCodeConfig", "args": ["", "rakazo-tools"]}
+{"fn": "openCodeConfig", "args": ["", "mcp"]}
+{"fn": "openCodeConfig", "args": ["", ""]}
+{"fn": "openCodeConfig", "args": ["", "123"]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", "rakazo"]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", "allora"]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", "rakazo-tools"]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", "mcp"]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", ""]}
+{"fn": "openCodeConfig", "args": ["Réponds en français. 日本語も話せます 🙂", "123"]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", "rakazo"]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", "allora"]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", "rakazo-tools"]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", "mcp"]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", ""]}
+{"fn": "openCodeConfig", "args": ["Line with \"quotes\" and \\backslashes\\ and\ttabs", "123"]}

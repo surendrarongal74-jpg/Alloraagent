@@ -11,6 +11,9 @@ members = [
     "personal-calendar-rs",
     "redaction-rs",
     "deployment-rs",
+    "meetings-rs",
+    "opencode-rs",
+    "social-presentation-rs",
 ]
 
 [profile.release]

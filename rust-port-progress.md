@@ -17,7 +17,7 @@
 - redaction-rs (packages/logging/src/redaction.ts): diff 1587/1587, gate passed (exact). Cases = 32 real inputs (rust/inputs/redaction.jsonl) + generated; held-out 98 fresh + 50 perturbed match.
 - deployment-rs (packages/core/src/deployment/): diff 7235/7235, gate passed (exact) after one fix: 3 clippy `cmp_owned` errors in port.rs (`Value::from("x")` comparisons -> `== "x"`); behavior was already exact. 114 real inputs (rust/inputs/deployment.jsonl) + generated; held-out 816 fresh + 1050 perturbed match. Note: 1726 recorded errors compared by class only (rust-anything default; `record --messages` would compare text too).
 - TS repo /workspace/work/allora-agent-v2, local branch rust-port (NOT pushed, no PR): wave 1 commit ab9fc0e (8 units), wave 2 commit 22c5d66 (redaction-rs, deployment-rs). packages/ clean.
-- Standalone repo /workspace/work/allora-agent-v2-rust (github.com/surendrarongal74-jpg/Alloraagent, main): ffe4bba (8 units); wave 3 commit adds redaction-rs, deployment-rs (see git log). Workspace `cargo check --workspace` and `cargo build --release` pass with 10 members.
+- Standalone repo /workspace/work/allora-agent-v2-rust (github.com/surendrarongal74-jpg/Alloraagent, main): ffe4bba (8 units); wave 3 commit 338892c adds redaction-rs, deployment-rs, pushed to origin main 2026-12-21. Workspace `cargo check --workspace` and `cargo build --release` pass with 10 members.
 
 ### Gate results, all 10 units (exact comparison, no loosening flags)
 | # | Crate | Original | Cases | TS commit |
@@ -49,3 +49,10 @@ rust-migration-plan.md's "Start here" lists exactly the 10 units above, so it ha
 
 ## Next
 1. Wave 4: record/port/gate the next 10 above 2. push rust-port / open draft PR on allora-agent-v2 only when the user asks 3. front door (axum)
+
+## 2026-12-21 wave 4 (evening)
+Batch order: meetings, opencode, social-presentation, computer-locale, egress-probe, i18n run-error, i18n plugin-catalog, i18n user-error, core pages. UI (apps/web/src/pwa/) and testkit skipped.
+- meetings-rs (packages/core/src/meetings/, showCalendarStatusRetry; meetingPlatformNames is a constant, not bridged): 57/57, gate passed (exact). Port returns the JS `&&`/`||` value, so non-boolean flags come back as themselves.
+- opencode-rs (packages/adapters/src/providers/agent-cli/opencode/, openCodeConfig; the openCodeAgent descriptor with fs launch stays in TS): 262/262, gate passed; held-out 46 fresh + 50 perturbed.
+- social-presentation-rs (packages/auth/src/social-presentation.ts): 223/223, gate passed; held-out 15 + 50.
+- TS clone commit ba18838 (local rust-port). Standalone push: see below.

@@ -1,0 +1,30 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "packages/auth/src/social-presentation.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "social-presentation-rs",
+  "exports": [
+    {
+      "name": "socialPresentation",
+      "file": "packages/auth/src/social-presentation.ts",
+      "line": 4,
+      "params": [
+        {
+          "name": "id",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "z.infer<typeof signInProviderSchema>[\"presentation\"]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

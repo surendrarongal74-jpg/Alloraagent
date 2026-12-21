@@ -1,0 +1,66 @@
+{
+  "unit": "packages/auth/src/social-presentation.ts",
+  "files": 1,
+  "fingerprint": "4911ef3c3e842a9a",
+  "file_sha256": {
+    "packages/auth/src/social-presentation.ts": "9a3e6aecdfede4f32acde22d913d82a1ce471ef76b5c203bf6f5ea85f2bbae68"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Etc/UTC"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 223,
+  "cases_hash": "022f71feb0f782ec",
+  "coverage": {
+    "lines": 42,
+    "reached": 42,
+    "files": [
+      {
+        "file": "packages/auth/src/social-presentation.ts",
+        "lines": 42,
+        "reached": 42,
+        "missed": ""
+      }
+    ]
+  },
+  "generated": 223,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "packages/auth/src/social-presentation.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v24.15.0",
+    "v8": "13.6.233.17-node.48",
+    "icu": "78.2",
+    "unicode": "17.0",
+    "tz": "2026a",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/social-presentation-rs",
+      "--inputs",
+      "rust/inputs/social-presentation.jsonl"
+    ],
+    "cwd": "../.."
+  }
+}

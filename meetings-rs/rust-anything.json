@@ -1,0 +1,30 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "packages/core/src/meetings/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "meetings-rs",
+  "exports": [
+    {
+      "name": "showCalendarStatusRetry",
+      "file": "packages/core/src/meetings/calendar-availability.ts",
+      "line": 2,
+      "params": [
+        {
+          "name": "status",
+          "ts_type": "{\n  data: { available: boolean } | undefined;\n  isError: boolean;\n  isFetched: boolean;\n  isFetching: boolean;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": []
+}

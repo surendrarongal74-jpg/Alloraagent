@@ -1,0 +1,24 @@
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": false}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": true}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": false}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": true}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": false}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": true}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": false}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": true}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": false, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": true, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": false, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": true, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": false, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": true, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": false, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": true, "data": {"available": true}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": false, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": false, "isFetching": true, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": false, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": false, "isFetched": true, "isFetching": true, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": false, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": false, "isFetching": true, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": false, "data": {"available": false}}]}
+{"fn": "showCalendarStatusRetry", "args": [{"isError": true, "isFetched": true, "isFetching": true, "data": {"available": false}}]}
