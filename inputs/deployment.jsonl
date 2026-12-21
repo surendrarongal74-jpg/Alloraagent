@@ -1,0 +1,114 @@
+{"fn": "forkImageTag", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"]}
+{"fn": "commitImageTag", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"]}
+{"fn": "isGitCommit", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"]}
+{"fn": "forkImageTag", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a0123456789abcdef01234567"]}
+{"fn": "commitImageTag", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a0123456789abcdef01234567"]}
+{"fn": "isGitCommit", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a0123456789abcdef01234567"]}
+{"fn": "forkImageTag", "args": ["3F2A9C1E5B7D4A6F8E0C2B1D3A5F7E9C0B2D4F6A"]}
+{"fn": "commitImageTag", "args": ["3F2A9C1E5B7D4A6F8E0C2B1D3A5F7E9C0B2D4F6A"]}
+{"fn": "isGitCommit", "args": ["3F2A9C1E5B7D4A6F8E0C2B1D3A5F7E9C0B2D4F6A"]}
+{"fn": "forkImageTag", "args": [" 3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\n"]}
+{"fn": "commitImageTag", "args": [" 3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\n"]}
+{"fn": "isGitCommit", "args": [" 3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\n"]}
+{"fn": "forkImageTag", "args": ["3f2a9c1"]}
+{"fn": "commitImageTag", "args": ["3f2a9c1"]}
+{"fn": "isGitCommit", "args": ["3f2a9c1"]}
+{"fn": "imageRef", "args": ["ghcr.io/elie222/rakazo/app", "v1.4.2"]}
+{"fn": "isValidImageName", "args": ["ghcr.io/elie222/rakazo/app"]}
+{"fn": "isValidImageTag", "args": ["v1.4.2"]}
+{"fn": "imageRef", "args": ["ghcr.io/elie222/rakazo/app", "sha-3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"]}
+{"fn": "isValidImageName", "args": ["ghcr.io/elie222/rakazo/app"]}
+{"fn": "isValidImageTag", "args": ["sha-3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"]}
+{"fn": "imageRef", "args": ["localhost:5000/rakazo/app", "local"]}
+{"fn": "isValidImageName", "args": ["localhost:5000/rakazo/app"]}
+{"fn": "isValidImageTag", "args": ["local"]}
+{"fn": "imageRef", "args": ["rakazo/app", "latest"]}
+{"fn": "isValidImageName", "args": ["rakazo/app"]}
+{"fn": "isValidImageTag", "args": ["latest"]}
+{"fn": "imageRef", "args": ["Docker.io/x", "v1"]}
+{"fn": "isValidImageName", "args": ["Docker.io/x"]}
+{"fn": "isValidImageTag", "args": ["v1"]}
+{"fn": "imageRef", "args": ["ghcr.io/a/b", "-bad"]}
+{"fn": "isValidImageName", "args": ["ghcr.io/a/b"]}
+{"fn": "isValidImageTag", "args": ["-bad"]}
+{"fn": "parseLsRemoteTags", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.2.0\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.2.0^{}\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.10.0\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v2.0.0-rc.1\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/heads/main\n"]}
+{"fn": "parseLsRemoteReleases", "args": ["3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.2.0\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.2.0^{}\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v1.10.0\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/tags/v2.0.0-rc.1\n3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a\trefs/heads/main\n"]}
+{"fn": "parseLsRemoteReleases", "args": ["  3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a   refs/tags/v0.1.0  \r\n"]}
+{"fn": "selectLatestRelease", "args": [[{"tag": "v1.2.0", "commit": "3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"}, {"tag": "v1.10.0", "commit": "3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a0123456789abcdef01234567"}, {"tag": "v2.0.0-beta", "commit": "3f2a9c1e5b7d4a6f8e0c2b1d3a5f7e9c0b2d4f6a"}]]}
+{"fn": "composePullArgv", "args": [{"composeFiles": ["infra/compose/docker-compose.prod.yml", "infra/compose/overlay.yml"], "envFiles": [".env"], "projectName": "rakazo-prod"}]}
+{"fn": "composeUpArgv", "args": [{"composeFiles": ["infra/compose/docker-compose.prod.yml", "infra/compose/overlay.yml"], "envFiles": [".env"], "projectName": "rakazo-prod"}, {"build": true}]}
+{"fn": "composePsArgv", "args": [{"composeFiles": ["infra/compose/docker-compose.prod.yml", "infra/compose/overlay.yml"], "envFiles": [".env"], "projectName": "rakazo-prod"}]}
+{"fn": "composeUpArgv", "args": [{"composeFiles": ["docker-compose.yml"], "services": ["api", "worker", "web", "bots"]}]}
+{"fn": "composeUpdatePlan", "args": [{"strategy": "build", "target": {"composeFiles": ["infra/compose/docker-compose.prod.yml", "infra/compose/overlay.yml"], "envFiles": [".env"], "projectName": "rakazo-prod"}, "repoUrl": "https://github.com/me/rakazo", "branch": "dev", "repointRemote": true}]}
+{"fn": "composeUpdatePlan", "args": [{"strategy": "pull", "target": {"composeFiles": ["infra/compose/docker-compose.prod.yml", "infra/compose/overlay.yml"], "envFiles": [".env"], "projectName": "rakazo-prod"}}]}
+{"fn": "composeUpdatePlan", "args": [{"strategy": "build", "target": {"composeFiles": ["a.yml"]}}]}
+{"fn": "upsertEnvAssignments", "args": ["# prod\nRAKAZO_IMAGE_TAG=v1.2.0\nexport DATABASE_URL=\"postgres://x\"\nFOO='multi\nRAKAZO_IMAGE_TAG=evil'\n", {"RAKAZO_IMAGE_TAG": "v1.3.0", "RAKAZO_IMAGE_TAG_PREVIOUS": "v1.2.0"}]}
+{"fn": "upsertEnvAssignments", "args": ["﻿A=1\r\nB: 2\r\n", {"B": "3"}]}
+{"fn": "upsertEnvAssignments", "args": ["", {"RAKAZO_IMAGE_TAG": "local"}]}
+{"fn": "rollbackTarget", "args": [{"currentTag": "v1.3.0", "previousTag": "v1.2.0"}]}
+{"fn": "rollbackTarget", "args": [{"currentTag": "v1.3.0", "previousTag": "v1.3.0"}]}
+{"fn": "rollbackTarget", "args": [{"currentTag": null, "previousTag": null}]}
+{"fn": "normalizeRepoUrl", "args": ["https://github.com/elie222/rakazo"]}
+{"fn": "repoIdentity", "args": ["https://github.com/elie222/rakazo"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://github.com/elie222/rakazo"]}
+{"fn": "normalizeRepoUrl", "args": ["https://github.com/rakazobot/rakazo.git"]}
+{"fn": "repoIdentity", "args": ["https://github.com/rakazobot/rakazo.git"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://github.com/rakazobot/rakazo.git"]}
+{"fn": "normalizeRepoUrl", "args": ["git@github.com:me/rakazo.git"]}
+{"fn": "repoIdentity", "args": ["git@github.com:me/rakazo.git"]}
+{"fn": "isOfficialRepoUrl", "args": ["git@github.com:me/rakazo.git"]}
+{"fn": "normalizeRepoUrl", "args": ["ssh://git@gitlab.com:2222/grp/sub/repo.git"]}
+{"fn": "repoIdentity", "args": ["ssh://git@gitlab.com:2222/grp/sub/repo.git"]}
+{"fn": "isOfficialRepoUrl", "args": ["ssh://git@gitlab.com:2222/grp/sub/repo.git"]}
+{"fn": "normalizeRepoUrl", "args": ["http://github.com/a/b"]}
+{"fn": "repoIdentity", "args": ["http://github.com/a/b"]}
+{"fn": "isOfficialRepoUrl", "args": ["http://github.com/a/b"]}
+{"fn": "normalizeRepoUrl", "args": ["https://user:pw@github.com/a/b"]}
+{"fn": "repoIdentity", "args": ["https://user:pw@github.com/a/b"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://user:pw@github.com/a/b"]}
+{"fn": "normalizeRepoUrl", "args": ["https://github.com/a/b?x=1"]}
+{"fn": "repoIdentity", "args": ["https://github.com/a/b?x=1"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://github.com/a/b?x=1"]}
+{"fn": "normalizeRepoUrl", "args": ["https://github.com/a"]}
+{"fn": "repoIdentity", "args": ["https://github.com/a"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://github.com/a"]}
+{"fn": "normalizeRepoUrl", "args": ["https://GitHub.com/Elie222/Rakazo/"]}
+{"fn": "repoIdentity", "args": ["https://GitHub.com/Elie222/Rakazo/"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://GitHub.com/Elie222/Rakazo/"]}
+{"fn": "normalizeRepoUrl", "args": ["-https://x/y/z"]}
+{"fn": "repoIdentity", "args": ["-https://x/y/z"]}
+{"fn": "isOfficialRepoUrl", "args": ["-https://x/y/z"]}
+{"fn": "normalizeRepoUrl", "args": ["https://xn--bcher-kva.example/a/b"]}
+{"fn": "repoIdentity", "args": ["https://xn--bcher-kva.example/a/b"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://xn--bcher-kva.example/a/b"]}
+{"fn": "normalizeRepoUrl", "args": ["https://bücher.example/a/b"]}
+{"fn": "repoIdentity", "args": ["https://bücher.example/a/b"]}
+{"fn": "isOfficialRepoUrl", "args": ["https://bücher.example/a/b"]}
+{"fn": "normalizeRepoUrl", "args": ["ssh://bad user@h/a/b"]}
+{"fn": "repoIdentity", "args": ["ssh://bad user@h/a/b"]}
+{"fn": "isOfficialRepoUrl", "args": ["ssh://bad user@h/a/b"]}
+{"fn": "normalizeUpdateBranch", "args": ["main"]}
+{"fn": "normalizeUpdateBranch", "args": ["feature/x"]}
+{"fn": "normalizeUpdateBranch", "args": ["release-1.2"]}
+{"fn": "normalizeUpdateBranch", "args": ["-x"]}
+{"fn": "normalizeUpdateBranch", "args": ["a..b"]}
+{"fn": "normalizeUpdateBranch", "args": ["a.lock"]}
+{"fn": "normalizeUpdateBranch", "args": ["@"]}
+{"fn": "normalizeUpdateBranch", "args": ["refs/heads/x"]}
+{"fn": "normalizeUpdateBranch", "args": ["x/.y"]}
+{"fn": "normalizeUpdateBranch", "args": ["a b"]}
+{"fn": "validateUpdateRequest", "args": [{"repoUrl": "https://github.com/elie222/rakazo", "branch": "main"}]}
+{"fn": "validateUpdateRequest", "args": [{"repoUrl": "git@github.com:me/fork.git", "branch": "dev"}]}
+{"fn": "parseGitStatusPorcelain", "args": [" M apps/api/src/index.ts\n?? new.txt\nR  a -> b\n\n"]}
+{"fn": "parseGitNameOnly", "args": ["a.ts\n  b.ts  \n\n"]}
+{"fn": "resolveTrackedDirtyPaths", "args": [{"porcelainChanged": ["a", "b"], "contentChanged": ["b"], "contentDiffOk": true, "untrackedPaths": ["c", "b"]}]}
+{"fn": "resolveComposeProjectName", "args": [{"COMPOSE_PROJECT_NAME": " rakazo-prod2 "}]}
+{"fn": "resolveComposeProjectName", "args": [{"RAKAZO_COMPOSE_PROJECT_NAME": "-bad"}]}
+{"fn": "detectRestartSupervisor", "args": [{"INVOCATION_ID": "abc"}]}
+{"fn": "detectRestartSupervisor", "args": [{"pm_id": "0", "RAKAZO_UPDATE_RESTART_SUPERVISOR": " docker "}]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", "true", true]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", " TRUE ", true]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", "0", true]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", "yes", true]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", null, true]}
+{"fn": "parseEnvFlag", "args": ["RAKAZO_SELF_UPDATE", "", true]}

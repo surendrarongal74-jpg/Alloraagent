@@ -36,12 +36,13 @@ front door that is still to come.
 | bounded-event-rs | packages/logging/src/bounded-event.ts | 222/222 |
 | mermaid-rs | packages/chat-ui/src/mermaid.ts | 710/710 |
 | personal-calendar-rs | packages/contracts/src/personal-calendar/ | 41/41 |
+| redaction-rs | packages/logging/src/redaction.ts | 1587/1587 |
+| deployment-rs | packages/core/src/deployment/ | 7235/7235 |
 
 ## What is left
 
 About 377 units in the plan: 166 ready, 130 caution, 3 blocked, 78 that stay in TypeScript (UI).
-In progress: redaction-rs (packages/logging/src/redaction.ts) and deployment-rs
-(packages/core/src/deployment/). See [rust-migration-plan.md](rust-migration-plan.md) for the order
+All ten "Start here" units of the plan are ported; the next ten are listed in the progress log. See [rust-migration-plan.md](rust-migration-plan.md) for the order
 and [rust-port-progress.md](rust-port-progress.md) for the current state.
 
 ## Build

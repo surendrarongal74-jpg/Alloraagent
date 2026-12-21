@@ -1,0 +1,270 @@
+{"fn":"chooseUpdateStrategy","args":[{"official":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":147}}
+{"fn":"chooseUpdateStrategy","args":[{"official":false}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":148}}
+{"fn":"commitImageTag","args":["0123456789abcdef0123456789abcdef01234567"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":83}}
+{"fn":"commitImageTag","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":87}}
+{"fn":"compareReleaseTags","args":[{"tag":"v0.9.0","major":0,"minor":9,"patch":0,"prerelease":null},{"tag":"v0.10.0","major":0,"minor":10,"patch":0,"prerelease":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":103}}
+{"fn":"compareReleaseTags","args":[{"tag":"v1.0.0-rc.1","major":1,"minor":0,"patch":0,"prerelease":"rc.1"},{"tag":"v1.0.0","major":1,"minor":0,"patch":0,"prerelease":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":106}}
+{"fn":"compareReleaseTags","args":[{"tag":"v0.2.0","major":0,"minor":2,"patch":0,"prerelease":null},{"tag":"v0.1.0","major":0,"minor":1,"patch":0,"prerelease":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":126}}
+{"fn":"compareReleaseTags","args":[{"tag":"v0.10.2","major":0,"minor":10,"patch":2,"prerelease":null},{"tag":"v0.1.0","major":0,"minor":1,"patch":0,"prerelease":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":137}}
+{"fn":"compareReleaseTags","args":[{"tag":"v0.9.9","major":0,"minor":9,"patch":9,"prerelease":null},{"tag":"v0.10.2","major":0,"minor":10,"patch":2,"prerelease":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":137}}
+{"fn":"composePsArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":201}}
+{"fn":"composePsArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"projectName":"operator-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":260}}
+{"fn":"composePsArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":272}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":172}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":199}}
+{"fn":"composePullArgv","args":[{"composeFiles":[],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":211}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":216}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":248}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"projectName":"operator-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":260}}
+{"fn":"composePullArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"projectName":"two words"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":277}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":200}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":222}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"services":[]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":231}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":248}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]},{"build":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":248}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"projectName":"operator-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":260}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"],"projectName":"-f"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":276}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":281}}
+{"fn":"composeUpArgv","args":[{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]},{"build":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":287}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"pull","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":248}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"build","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml","/srv/rakazo/ops/compose/docker-compose.sandbox.yml"],"envFiles":["/srv/rakazo/.env"],"services":["api","worker","web","supervisor"]}}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":248}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"pull","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]}}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":431}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"build","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]},"repoUrl":"https://github.com/someone/rakazo","branch":"trunk","repointRemote":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":440}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"build","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]},"branch":"main","repointRemote":false}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":461}}
+{"fn":"composeUpdatePlan","args":[{"strategy":"build","target":{"composeFiles":["/srv/rakazo/infra/compose/docker-compose.prod.yml"],"envFiles":["/srv/rakazo/.env"]},"repoUrl":"https://github.com/someone/rakazo","branch":"main","repointRemote":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":472}}
+{"fn":"detectRestartSupervisor","args":[{"RAKAZO_UPDATE_RESTART_SUPERVISOR":"docker"}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":131}}
+{"fn":"detectRestartSupervisor","args":[{"INVOCATION_ID":"abc"}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":138}}
+{"fn":"detectRestartSupervisor","args":[{"pm_id":"0"}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":142}}
+{"fn":"detectRestartSupervisor","args":[{}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":146}}
+{"fn":"detectRestartSupervisor","args":[{"RAKAZO_UPDATE_RESTART_SUPERVISOR":"  "}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":147}}
+{"fn":"forkImageTag","args":["0123456789abcdef0123456789abcdef01234567"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":80}}
+{"fn":"forkImageTag","args":["HEAD"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":86}}
+{"fn":"gitIndexContentDiffArgv","args":[],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":352}}
+{"fn":"gitStatusArgv","args":[],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":336}}
+{"fn":"gitUntrackedFilesArgv","args":[],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":361}}
+{"fn":"gitWorktreeContentDiffArgv","args":[],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":344}}
+{"fn":"imageRef","args":["ghcr.io/elie222/rakazo/app","v1.0.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":74}}
+{"fn":"imageRef","args":["ghcr.io/elie222/rakazo/app","-rm"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":75}}
+{"fn":"imageRef","args":["BAD NAME","local"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":76}}
+{"fn":"isOfficialRepoUrl","args":["git@github.com:elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":77}}
+{"fn":"isOfficialRepoUrl","args":["https://github.com/rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":78}}
+{"fn":"isOfficialRepoUrl","args":["git@github.com:rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":79}}
+{"fn":"isOfficialRepoUrl","args":["https://github.com/attacker/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":80}}
+{"fn":"isOfficialRepoUrl","args":["https://github.com/rakazobot/rakazo-fork"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":81}}
+{"fn":"isOfficialRepoUrl","args":["https://githubb.com/elie222/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":82}}
+{"fn":"isOfficialRepoUrl","args":["https://github.com/elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":640}}
+{"fn":"isOfficialRepoUrl","args":["https://github.com/someone/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":651}}
+{"fn":"isValidComposeProjectName","args":["rakazo-prod"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":172}}
+{"fn":"isValidComposeProjectName","args":["operator-stack"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":260}}
+{"fn":"isValidComposeProjectName","args":["-f"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":276}}
+{"fn":"isValidComposeProjectName","args":["two words"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":277}}
+{"fn":"isValidComposeProjectName","args":["live-stack"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":307}}
+{"fn":"isValidComposeProjectName","args":["manual-stack"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":317}}
+{"fn":"isValidComposeProjectName","args":["-p"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":327}}
+{"fn":"isValidComposeProjectName","args":["evil;rm"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":328}}
+{"fn":"isValidImageName","args":["ghcr.io/elie222/rakazo/app"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":64}}
+{"fn":"isValidImageName","args":["ghcr.io:5000/owner/app"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":65}}
+{"fn":"isValidImageName","args":["rakazo/app"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":66}}
+{"fn":"isValidImageName","args":["Ghcr.io/owner/app"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":67}}
+{"fn":"isValidImageName","args":["owner/app:tag"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":68}}
+{"fn":"isValidImageName","args":["owner/../app"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":69}}
+{"fn":"isValidImageName","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":70}}
+{"fn":"isValidImageName","args":["BAD NAME"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":76}}
+{"fn":"isValidImageTag","args":["latest"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":46}}
+{"fn":"isValidImageTag","args":["v1.2.3"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":47}}
+{"fn":"isValidImageTag","args":["sha-0123456"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":48}}
+{"fn":"isValidImageTag","args":["local-0123456789ab"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":49}}
+{"fn":"isValidImageTag","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":53}}
+{"fn":"isValidImageTag","args":["-rm"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":54}}
+{"fn":"isValidImageTag","args":[".hidden"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":55}}
+{"fn":"isValidImageTag","args":["v1 v2"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":56}}
+{"fn":"isValidImageTag","args":["v1;rm -rf /"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":57}}
+{"fn":"isValidImageTag","args":["v1\nv2"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":58}}
+{"fn":"isValidImageTag","args":["v1/../../etc"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":59}}
+{"fn":"isValidImageTag","args":["v11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":60}}
+{"fn":"isValidImageTag","args":["v1.0.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":74}}
+{"fn":"isValidImageTag","args":["v0.1.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":121}}
+{"fn":"isValidImageTag","args":["v0.2.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":121}}
+{"fn":"isValidImageTag","args":["-dangerous"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":133}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/elie222/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":16}}
+{"fn":"normalizeRepoUrl","args":["  https://github.com/me/rakazo.git/  "],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":19}}
+{"fn":"normalizeRepoUrl","args":["https://git.example.com:8443/team/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":22}}
+{"fn":"normalizeRepoUrl","args":["git@github.com:me/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":28}}
+{"fn":"normalizeRepoUrl","args":["ssh://git@github.com/me/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":31}}
+{"fn":"normalizeRepoUrl","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["   "],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["http://github.com/me/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["git://github.com/me/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["file:///etc/passwd"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["/srv/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/onlyone"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/../../etc"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://user:secret@github.com/me/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://token@github.com/me/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["ssh://bad%0auser@github.com/me/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/rakazo?x=1"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/rakazo#frag"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/rak azo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["--upload-pack=touch /tmp/pwned"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["-o ProxyCommand=id"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/rakazoxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":57}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/me/rakazo\n--exec=id"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":62}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":70}}
+{"fn":"normalizeRepoUrl","args":["git@github.com:elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":71}}
+{"fn":"normalizeRepoUrl","args":["ssh://git@github.com/Elie222/ALLORA"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":72}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":78}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/rakazobot/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":78}}
+{"fn":"normalizeRepoUrl","args":["git@github.com:rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":79}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/attacker/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":80}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/rakazobot/rakazo-fork"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":81}}
+{"fn":"normalizeRepoUrl","args":["https://githubb.com/elie222/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":82}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/someone/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":651}}
+{"fn":"normalizeRepoUrl","args":["http://github.com/a/b"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["https://user:pw@github.com/a/b"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/a/b?x=1"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/../etc"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["--upload-pack=id"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/a/b\nrm"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeRepoUrl","args":["https://github.com/a/b"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeUpdateBranch","args":["  main  "],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":88}}
+{"fn":"normalizeUpdateBranch","args":["release/1.2"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":89}}
+{"fn":"normalizeUpdateBranch","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["with space"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["-f"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["a..b"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["tip@{1}"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["bad~1"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["x:y"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":[".hidden"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["feature/.hidden"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["feature//nested"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["trailing."],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["@"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["/lead"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["t/"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":["x.lock"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":110}}
+{"fn":"normalizeUpdateBranch","args":[" main "],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":640}}
+{"fn":"normalizeUpdateBranch","args":["main"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":651}}
+{"fn":"normalizeUpdateBranch","args":["--exec=id"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeUpdateBranch","args":["main..evil"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"normalizeUpdateBranch","args":["main\tid"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"parseEnvFlag","args":["X","false",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":6}}
+{"fn":"parseEnvFlag","args":["X","FALSE",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":6}}
+{"fn":"parseEnvFlag","args":["X","False",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":6}}
+{"fn":"parseEnvFlag","args":["X"," false ",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":6}}
+{"fn":"parseEnvFlag","args":["X","0",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":6}}
+{"fn":"parseEnvFlag","args":["X","true",false],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":10}}
+{"fn":"parseEnvFlag","args":["X","TRUE",false],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":10}}
+{"fn":"parseEnvFlag","args":["X"," true ",false],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":10}}
+{"fn":"parseEnvFlag","args":["X","1",false],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":10}}
+{"fn":"parseEnvFlag","args":["X",{"$undefined":true},true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":14}}
+{"fn":"parseEnvFlag","args":["X","  ",false],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":15}}
+{"fn":"parseEnvFlag","args":["X","no",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":19}}
+{"fn":"parseEnvFlag","args":["X","off",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":19}}
+{"fn":"parseEnvFlag","args":["X","flase",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":19}}
+{"fn":"parseEnvFlag","args":["X","2",true],"from":{"source":"tests","file":"packages/core/src/deployment/env-flag.test.ts","line":19}}
+{"fn":"parseGitNameOnly","args":["apps/api/src/app.ts\npackages/core/src/x.ts\n"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":370}}
+{"fn":"parseGitNameOnly","args":["\n  \n"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":374}}
+{"fn":"parseGitStatusPorcelain","args":[""],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":117}}
+{"fn":"parseGitStatusPorcelain","args":["\n  \n"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":118}}
+{"fn":"parseGitStatusPorcelain","args":[" M apps/api/src/app.ts\nA  packages/core/src/x.ts\n"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":122}}
+{"fn":"parseLsRemoteReleases","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\trefs/tags/v0.1.0\n1111111111111111111111111111111111111111\trefs/tags/v0.1.0^{}\n2222222222222222222222222222222222222222\trefs/tags/v0.2.0\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\trefs/heads/main\ncccccccccccccccccccccccccccccccccccccccc\trefs/tags/\n"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":122}}
+{"fn":"parseLsRemoteTags","args":["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\trefs/tags/v0.1.0\n1111111111111111111111111111111111111111\trefs/tags/v0.1.0^{}\n2222222222222222222222222222222222222222\trefs/tags/v0.2.0\nbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\trefs/heads/main\ncccccccccccccccccccccccccccccccccccccccc\trefs/tags/\n"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":121}}
+{"fn":"parseLsRemoteTags","args":["aa\trefs/tags/-dangerous\nbb\trefs/tags/v1.0.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":133}}
+{"fn":"parseReleaseTag","args":["v1.2.3"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":93}}
+{"fn":"parseReleaseTag","args":["v1.2.3-rc.1"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":94}}
+{"fn":"parseReleaseTag","args":["1.2.3"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":95}}
+{"fn":"parseReleaseTag","args":["v1.2"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":96}}
+{"fn":"parseReleaseTag","args":["latest"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":97}}
+{"fn":"parseReleaseTag","args":["v0.9.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":101}}
+{"fn":"parseReleaseTag","args":["v0.10.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":102}}
+{"fn":"parseReleaseTag","args":["v1.0.0-rc.1"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":104}}
+{"fn":"parseReleaseTag","args":["v1.0.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":105}}
+{"fn":"parseReleaseTag","args":["v0.1.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":126}}
+{"fn":"parseReleaseTag","args":["v0.2.0"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":126}}
+{"fn":"parseReleaseTag","args":["v0.10.2"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":137}}
+{"fn":"parseReleaseTag","args":["v0.9.9"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":137}}
+{"fn":"parseReleaseTag","args":["v1.1.0-rc.3"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":138}}
+{"fn":"parseReleaseTag","args":["v2.0.0-rc.1"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":139}}
+{"fn":"parseReleaseTag","args":["main"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":140}}
+{"fn":"repoIdentity","args":["https://github.com/elie222/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":69}}
+{"fn":"repoIdentity","args":["https://github.com/elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":70}}
+{"fn":"repoIdentity","args":["git@github.com:elie222/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":71}}
+{"fn":"repoIdentity","args":["ssh://git@github.com/Elie222/ALLORA"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":72}}
+{"fn":"repoIdentity","args":["https://github.com/rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":78}}
+{"fn":"repoIdentity","args":["https://github.com/rakazobot/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":78}}
+{"fn":"repoIdentity","args":["git@github.com:rakazobot/rakazo.git"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":79}}
+{"fn":"repoIdentity","args":["https://github.com/attacker/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":80}}
+{"fn":"repoIdentity","args":["https://github.com/rakazobot/rakazo-fork"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":81}}
+{"fn":"repoIdentity","args":["https://githubb.com/elie222/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":82}}
+{"fn":"repoIdentity","args":["https://github.com/someone/rakazo"],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":651}}
+{"fn":"resolveComposeProjectName","args":[{"COMPOSE_PROJECT_NAME":"live-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":307}}
+{"fn":"resolveComposeProjectName","args":[{"COMPOSE_PROJECT_NAME":"live-stack","RAKAZO_COMPOSE_PROJECT_NAME":"manual-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":309}}
+{"fn":"resolveComposeProjectName","args":[{"RAKAZO_COMPOSE_PROJECT_NAME":"manual-stack"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":317}}
+{"fn":"resolveComposeProjectName","args":[{}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":320}}
+{"fn":"resolveComposeProjectName","args":[{"COMPOSE_PROJECT_NAME":"  "}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":324}}
+{"fn":"resolveComposeProjectName","args":[{"COMPOSE_PROJECT_NAME":"evil;rm"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":328}}
+{"fn":"resolveExecutionMode","args":[{"hasUpdater":true,"hasCheckout":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":153}}
+{"fn":"resolveExecutionMode","args":[{"hasUpdater":false,"hasCheckout":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":157}}
+{"fn":"resolveExecutionMode","args":[{"hasUpdater":false,"hasCheckout":false}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":158}}
+{"fn":"resolveExecutionMode","args":[{"hasUpdater":true,"disabled":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":164}}
+{"fn":"resolveTrackedDirtyPaths","args":[{"porcelainChanged":["apps/api/src/app.ts","README.md"],"contentChanged":[],"contentDiffOk":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":379}}
+{"fn":"resolveTrackedDirtyPaths","args":[{"porcelainChanged":["apps/api/src/app.ts","README.md"],"contentChanged":["apps/api/src/app.ts"],"contentDiffOk":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":389}}
+{"fn":"resolveTrackedDirtyPaths","args":[{"porcelainChanged":[],"contentChanged":["packages/core/src/x.ts"],"contentDiffOk":true}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":399}}
+{"fn":"resolveTrackedDirtyPaths","args":[{"porcelainChanged":["apps/api/src/app.ts"],"contentChanged":[],"contentDiffOk":false}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":409}}
+{"fn":"resolveTrackedDirtyPaths","args":[{"porcelainChanged":[],"contentChanged":[],"contentDiffOk":true,"untrackedPaths":["packages/core/src/untracked.ts"]}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":419}}
+{"fn":"restartSupervisorAdvice","args":[{"kind":"none","label":null}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":151}}
+{"fn":"restartSupervisorAdvice","args":[{"kind":"systemd","label":"systemd"}],"from":{"source":"tests","file":"packages/core/src/deployment/self-update.test.ts","line":152}}
+{"fn":"rollbackTarget","args":[{"currentTag":"v1.1.0","previousTag":"v1.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":488}}
+{"fn":"rollbackTarget","args":[{"currentTag":"v1.1.0","previousTag":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":494}}
+{"fn":"rollbackTarget","args":[{"currentTag":"v1.1.0","previousTag":"-rm"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":497}}
+{"fn":"rollbackTarget","args":[{"currentTag":"v1.0.0","previousTag":"v1.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":500}}
+{"fn":"selectLatestRelease","args":[[{"tag":"v0.1.0","commit":"1111111111111111111111111111111111111111"},{"tag":"v0.2.0","commit":"2222222222222222222222222222222222222222"}]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":126}}
+{"fn":"selectLatestReleaseTag","args":[["v0.1.0","v0.10.2","v0.9.9"]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":137}}
+{"fn":"selectLatestReleaseTag","args":[["v1.0.0","v1.1.0-rc.3"]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":138}}
+{"fn":"selectLatestReleaseTag","args":[["v2.0.0-rc.1"]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":139}}
+{"fn":"selectLatestReleaseTag","args":[["main","latest"]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":140}}
+{"fn":"selectLatestReleaseTag","args":[[]],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":141}}
+{"fn":"upsertEnvAssignments","args":["# deployment\nPOSTGRES_PASSWORD=secret\nRAKAZO_IMAGE_TAG=v1.0.0\n",{"RAKAZO_IMAGE_TAG":"v1.1.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":514}}
+{"fn":"upsertEnvAssignments","args":["POSTGRES_PASSWORD=secret\n",{"RAKAZO_IMAGE_TAG":"v1.1.0","RAKAZO_IMAGE_TAG_PREVIOUS":"v1.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":520}}
+{"fn":"upsertEnvAssignments","args":["A=1\r\nRAKAZO_IMAGE_TAG=v1.0.0\r\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":534}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=stale\nA=1\nRAKAZO_IMAGE_TAG=still-stale\n",{"RAKAZO_IMAGE_TAG":"sha-0123456789abcdef0123456789abcdef01234567"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":541}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\n RAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\n\tRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\nRAKAZO_IMAGE_TAG = v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\nRAKAZO_IMAGE_TAG\t=\tv1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\n RAKAZO_IMAGE_TAG = v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\n export RAKAZO_IMAGE_TAG = 'v1.2.0' # pinned\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.1.0\nRAKAZO_IMAGE_TAG: \"v1.2.0\"\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":560}}
+{"fn":"upsertEnvAssignments","args":["RAKAZO_IMAGE_TAG=v1.0.0\r\nRAKAZO_IMAGE_TAG_PREVIOUS=v0.9.0\r\n# RAKAZO_IMAGE_TAG = commented\r\n  # RAKAZO_IMAGE_TAG=also-commented\r\nRAKAZO_IMAGE_TAG_EXTRA=untouched\r\nOTHER = 'keep # this' # comment\r\n\r\n \tRAKAZO_IMAGE_TAG \t= v1.2.0 # pinned\r\n\tRAKAZO_IMAGE_TAG_PREVIOUS = 'v1.1.0' # rollback",{"RAKAZO_IMAGE_TAG":"v2.0.0","RAKAZO_IMAGE_TAG_PREVIOUS":"v1.2.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":584}}
+{"fn":"upsertEnvAssignments","args":["notes.value: 'first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast' # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["﻿notes.value: 'first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast' # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":[" notes.value: 'first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast' # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["notes.value: \"first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast\" # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["﻿notes.value: \"first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast\" # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":[" notes.value: \"first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast\" # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["notes.value: `first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast` # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["﻿notes.value: `first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast` # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":[" notes.value: `first\\\nRAKAZO_IMAGE_TAG=v0.9.0\n RAKAZO_IMAGE_TAG = v1.0.0\nlast` # keep\nRAKAZO_IMAGE_TAG=v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":605}}
+{"fn":"upsertEnvAssignments","args":["﻿RAKAZO_IMAGE_TAG=v1.1.0\nRAKAZO_IMAGE_TAG = v1.2.0\n",{"RAKAZO_IMAGE_TAG":"v2.0.0"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":615}}
+{"fn":"upsertEnvAssignments","args":["",{"RAKAZO_IMAGE_TAG":"v1\nEVIL=1"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":628}}
+{"fn":"upsertEnvAssignments","args":["",{"RAKAZO_IMAGE_TAG":"v1 v2"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":628}}
+{"fn":"upsertEnvAssignments","args":["",{"RAKAZO_IMAGE_TAG":"$(id)"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":628}}
+{"fn":"upsertEnvAssignments","args":["",{"RAKAZO_IMAGE_TAG":"v1;rm -rf /"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":628}}
+{"fn":"upsertEnvAssignments","args":["",{"RAKAZO_IMAGE_TAG":"${OTHER}"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":628}}
+{"fn":"upsertEnvAssignments","args":["",{"a b":"1"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":633}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/elie222/rakazo.git","branch":" main "}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":640}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/someone/rakazo","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":651}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"http://github.com/a/b","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"file:///etc/passwd","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://user:pw@github.com/a/b","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b?x=1","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/../etc","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"--upload-pack=id","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b\nrm","branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b","branch":"--exec=id"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b","branch":"main..evil"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b","branch":"main\tid"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":42,"branch":"main"}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}
+{"fn":"validateUpdateRequest","args":[{"repoUrl":"https://github.com/a/b","branch":null}],"from":{"source":"tests","file":"packages/core/src/deployment/compose-update.test.ts","line":680}}

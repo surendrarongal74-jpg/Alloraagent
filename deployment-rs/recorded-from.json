@@ -1,0 +1,92 @@
+{
+  "unit": "packages/core/src/deployment/",
+  "files": 6,
+  "fingerprint": "f2bf761e8d49cc0b",
+  "file_sha256": {
+    "packages/core/src/deployment/compose-update.test.ts": "491577222e74cb2baf2bea7475dc9e828ff402fd546e1ceb0eee38b8257a66f7",
+    "packages/core/src/deployment/compose-update.ts": "8c7248ba990ea972ec8aa0db509c61c0c2136ff0cb04161908242b1df484a541",
+    "packages/core/src/deployment/env-flag.test.ts": "3093a218ebb1f4f4b9084e4dce3dc39964794bb189a420eccbda1bf8e166d612",
+    "packages/core/src/deployment/env-flag.ts": "9ba6d505319ce6f0be0a41a6d5d894b9e9137357ce5d311790e5eacc68bfc654",
+    "packages/core/src/deployment/self-update.test.ts": "3683be1565e90c20d65163a158f6ded2efdaabe8598b35a8a8f0c43166301cc1",
+    "packages/core/src/deployment/self-update.ts": "4fdd7153e949cc7c0608f823879308c556e3810dca7f269d84f37f4aa21c4502"
+  },
+  "closure": 2,
+  "loosened": {
+    "float_tolerance": null,
+    "ignore_key_order": false,
+    "messages": false,
+    "no_messages": false
+  },
+  "time_zone": {
+    "TZ": null,
+    "localtime": "Etc/UTC"
+  },
+  "locale": {
+    "LC_ALL": null,
+    "LC_CTYPE": null,
+    "LC_MESSAGES": null,
+    "LANG": "C.UTF-8"
+  },
+  "cases": 7235,
+  "cases_hash": "e2f1f9d846953f84",
+  "coverage": {
+    "lines": 742,
+    "reached": 737,
+    "files": [
+      {
+        "file": "packages/core/src/deployment/compose-update.ts",
+        "lines": 554,
+        "reached": 554,
+        "missed": ""
+      },
+      {
+        "file": "packages/core/src/deployment/env-flag.ts",
+        "lines": 16,
+        "reached": 16,
+        "missed": ""
+      },
+      {
+        "file": "packages/core/src/deployment/self-update.ts",
+        "lines": 172,
+        "reached": 167,
+        "missed": "83, 103-104, 111-112"
+      }
+    ]
+  },
+  "generated": 7235,
+  "dropped": 0,
+  "inapplicable": 0,
+  "explored": [],
+  "sources": true,
+  "ran": [
+    "packages/core/src/deployment/compose-update.ts",
+    "packages/core/src/deployment/env-flag.ts",
+    "packages/core/src/deployment/self-update.ts"
+  ],
+  "runtime": {
+    "program": "node",
+    "version": "v24.15.0",
+    "v8": "13.6.233.17-node.48",
+    "icu": "78.2",
+    "unicode": "17.0",
+    "tz": "2026a",
+    "cldr": "48.0",
+    "intl_locale": "en-US"
+  },
+  "invocation": {
+    "args": [
+      "record",
+      "rust/deployment-rs",
+      "--from-tests",
+      "--inputs",
+      "rust/inputs/deployment.jsonl",
+      "--",
+      "node_modules/.bin/vitest",
+      "run",
+      "packages/core/src/deployment/compose-update.test.ts",
+      "packages/core/src/deployment/env-flag.test.ts",
+      "packages/core/src/deployment/self-update.test.ts"
+    ],
+    "cwd": "../.."
+  }
+}

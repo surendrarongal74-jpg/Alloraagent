@@ -1,0 +1,712 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "packages/core/src/deployment/",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "deployment-rs",
+  "exports": [
+    {
+      "name": "isValidImageTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 56,
+      "params": [
+        {
+          "name": "tag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidImageName",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 60,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isValidComposeProjectName",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 69,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveComposeProjectName",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 79,
+      "params": [
+        {
+          "name": "env",
+          "ts_type": "Readonly<Record<string, string | undefined>>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "imageRef",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 92,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "tag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "forkImageTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 103,
+      "params": [
+        {
+          "name": "commit",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isLocalImageTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 113,
+      "params": [
+        {
+          "name": "tag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "commitImageTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 123,
+      "params": [
+        {
+          "name": "commit",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseReleaseTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 136,
+      "params": [
+        {
+          "name": "tag",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ReleaseTag | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "compareReleaseTags",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 148,
+      "params": [
+        {
+          "name": "a",
+          "ts_type": "ReleaseTag",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "b",
+          "ts_type": "ReleaseTag",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "number",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseLsRemoteTags",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 158,
+      "params": [
+        {
+          "name": "stdout",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseLsRemoteReleases",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 179,
+      "params": [
+        {
+          "name": "stdout",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "RemoteRelease[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "selectLatestReleaseTag",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 202,
+      "params": [
+        {
+          "name": "tags",
+          "ts_type": "readonly string[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "selectLatestRelease",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 212,
+      "params": [
+        {
+          "name": "releases",
+          "ts_type": "readonly RemoteRelease[]",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "RemoteRelease | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "chooseUpdateStrategy",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 235,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "{ official: boolean }",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "StrategyDecision",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveExecutionMode",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 261,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "{\n  hasUpdater?: boolean;\n  hasCheckout?: boolean;\n  disabled?: boolean;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ExecutionModeDecision",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "composePullArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 320,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "ComposeTarget",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "services",
+          "ts_type": "readonly string[]",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "ComposeInvocation",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "composeUpArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 327,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "ComposeTarget",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "options",
+          "ts_type": "{ build?: boolean; services?: readonly string[] }",
+          "optional": true,
+          "rest": false
+        }
+      ],
+      "returns": "ComposeInvocation",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "composePsArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 346,
+      "params": [
+        {
+          "name": "target",
+          "ts_type": "ComposeTarget",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ComposeInvocation",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "gitStatusArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 355,
+      "params": [],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "gitWorktreeContentDiffArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 367,
+      "params": [],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "gitIndexContentDiffArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 379,
+      "params": [],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "gitUntrackedFilesArgv",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 392,
+      "params": [],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseGitNameOnly",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 396,
+      "params": [
+        {
+          "name": "stdout",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "resolveTrackedDirtyPaths",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 417,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "{\n  porcelainChanged: readonly string[];\n  contentChanged: readonly string[];\n  contentDiffOk: boolean;\n  untrackedPaths?: readonly string[];\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "TrackedDirtyDecision",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "composeUpdatePlan",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 469,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "ComposeUpdatePlanInput",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "ComposeUpdateStep[]",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "rollbackTarget",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 528,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "{\n  currentTag: string | null;\n  previousTag: string | null;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "({ tag: string } | { error: string })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "upsertEnvAssignments",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 551,
+      "params": [
+        {
+          "name": "contents",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "assignments",
+          "ts_type": "Readonly<Record<string, string>>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "validateUpdateRequest",
+      "file": "packages/core/src/deployment/compose-update.ts",
+      "line": 594,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "{\n  repoUrl?: unknown;\n  branch?: unknown;\n}",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "({ request: UpdateRequest } | { error: string })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseEnvFlag",
+      "file": "packages/core/src/deployment/env-flag.ts",
+      "line": 6,
+      "params": [
+        {
+          "name": "name",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "value",
+          "ts_type": "string | undefined",
+          "optional": false,
+          "rest": false
+        },
+        {
+          "name": "defaultValue",
+          "ts_type": "boolean",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeRepoUrl",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 32,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "({ url: string } | { error: string })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "repoIdentity",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 88,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string | null",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isOfficialRepoUrl",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 115,
+      "params": [
+        {
+          "name": "url",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "normalizeUpdateBranch",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 122,
+      "params": [
+        {
+          "name": "input",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "({ branch: string } | { error: string })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "isGitCommit",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 147,
+      "params": [
+        {
+          "name": "value",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "boolean",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "parseGitStatusPorcelain",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 157,
+      "params": [
+        {
+          "name": "stdout",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "PorcelainStatus",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "detectRestartSupervisor",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 178,
+      "params": [
+        {
+          "name": "env",
+          "ts_type": "Record<string, string | undefined>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "(| { kind: \"systemd\" | \"pm2\" | \"declared\"; label: string }\n  | { kind: \"none\"; label: null })",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "restartSupervisorAdvice",
+      "file": "packages/core/src/deployment/self-update.ts",
+      "line": 188,
+      "params": [
+        {
+          "name": "supervisor",
+          "ts_type": "(| { kind: \"systemd\" | \"pm2\" | \"declared\"; label: string }\n  | { kind: \"none\"; label: null })",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "allocator": "rusty_alloc",
+  "end_state": "scaffold"
+}

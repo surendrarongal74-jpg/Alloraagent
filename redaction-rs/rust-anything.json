@@ -1,0 +1,50 @@
+{
+  "schema": "rust-anything/bridge@1",
+  "root": "../..",
+  "unit": "packages/logging/src/redaction.ts",
+  "language": "ts",
+  "kind": "napi",
+  "crate_name": "redaction-rs",
+  "exports": [
+    {
+      "name": "redactBindings",
+      "file": "packages/logging/src/redaction.ts",
+      "line": 73,
+      "params": [
+        {
+          "name": "bindings",
+          "ts_type": "Record<string, unknown>",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "Record<string, unknown>",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    },
+    {
+      "name": "redactSensitiveText",
+      "file": "packages/logging/src/redaction.ts",
+      "line": 335,
+      "params": [
+        {
+          "name": "text",
+          "ts_type": "string",
+          "optional": false,
+          "rest": false
+        }
+      ],
+      "returns": "string",
+      "is_async": false,
+      "is_generator": false,
+      "type_params": [],
+      "uses_instanceof": false
+    }
+  ],
+  "classes": [],
+  "js_only": [],
+  "allocator": "rusty_alloc",
+  "end_state": "scaffold"
+}

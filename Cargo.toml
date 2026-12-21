@@ -9,6 +9,8 @@ members = [
     "bounded-event-rs",
     "mermaid-rs",
     "personal-calendar-rs",
+    "redaction-rs",
+    "deployment-rs",
 ]
 
 [profile.release]

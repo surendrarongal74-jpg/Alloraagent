@@ -1,0 +1,32 @@
+{"fn": "redactSensitiveText", "args": ["POST /api/v1/chat 500 Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjMifQ.c2lnbmF0dXJl"]}
+{"fn": "redactSensitiveText", "args": ["fetch failed: https://user:s3cr3t%40pw@api.example.com/v1/models?key=abc"]}
+{"fn": "redactSensitiveText", "args": ["OPENAI_API_KEY=sk-proj-AbCdEf1234567890xyz started worker"]}
+{"fn": "redactSensitiveText", "args": ["{\"apiKey\":\"sk-live-1234567890abcdef\",\"model\":\"gpt-4o\",\"temperature\":0.2}"]}
+{"fn": "redactSensitiveText", "args": ["{\\\"password\\\":\\\"hunter2\\\",\\\"user\\\":\\\"bob\\\"}"]}
+{"fn": "redactSensitiveText", "args": ["Error: ENOENT: no such file or directory, open 'C:\\Users\\Jane Doe\\AppData\\Roaming\\allora\\config.json'"]}
+{"fn": "redactSensitiveText", "args": ["spawn /Users/surendra/Library/pnpm/node ENOENT"]}
+{"fn": "redactSensitiveText", "args": ["loaded profile from /home/ubuntu/.config/allora/settings.toml"]}
+{"fn": "redactSensitiveText", "args": ["Contact support@allora.dev or jane.doe+test@gmail.com for access"]}
+{"fn": "redactSensitiveText", "args": ["Shared page: https://allora.app/en/p/AbC123xyz_token?ref=mail"]}
+{"fn": "redactSensitiveText", "args": ["GET /api/v1/pages/shared/tok%2Fen123 200 12ms"]}
+{"fn": "redactSensitiveText", "args": ["cookie: session=abc123; Path=/; HttpOnly; csrf_token=xyz789"]}
+{"fn": "redactSensitiveText", "args": ["curl -H \"Authorization: Basic dXNlcjpwYXNz\" --api-key ak_live_9fJ2kLm https://x.io"]}
+{"fn": "redactSensitiveText", "args": ["CredentialsProviderError: Could not load credentials from any providers"]}
+{"fn": "redactSensitiveText", "args": ["/etc/passwd: permission denied"]}
+{"fn": "redactSensitiveText", "args": ["Headers.append: \"Bearer abc def\" is an invalid header value."]}
+{"fn": "redactSensitiveText", "args": ["stripe key sk_test_51HxYzAbCdEfGhIjKl and ck_orders_amount_positive constraint"]}
+{"fn": "redactSensitiveText", "args": ["db url postgres://allora:Pa55w0rd!@db.internal:5432/allora"]}
+{"fn": "redactSensitiveText", "args": ["redis://default:longpassword@redis:6379/0 connected"]}
+{"fn": "redactSensitiveText", "args": ["task-1234 finished in 3.2s token_count=512"]}
+{"fn": "redactSensitiveText", "args": ["webhook secret=whsec_abcdef1234567890 verified for tenant 42"]}
+{"fn": "redactSensitiveText", "args": ["\u00dcn\u00efc\u00f6d\u00e9 user m\u00fcller@stra\u00dfe.de logged in from /home/Jos\u00e9 Garc\u00eda/proj/x"]}
+{"fn": "redactSensitiveText", "args": ["TypeError: Cannot read properties of undefined (reading 'token')"]}
+{"fn": "redactSensitiveText", "args": ["x-api-key: AKIAIOSFODNN7EXAMPLE region=us-east-1"]}
+{"fn": "redactSensitiveText", "args": ["--password hunter2 --verbose"]}
+{"fn": "redactSensitiveText", "args": ["git clone https://ghp_abcdefghijklmnopqrstuvwxyz0123456789@github.com/org/repo.git"]}
+{"fn": "redactSensitiveText", "args": ["already [Redacted] and [user] markers stay"]}
+{"fn": "redactBindings", "args": [{"userId": "u_123", "email": "a@b.co", "requestedMaxTokens": 4096, "effectiveMaxTokens": 2048, "apiKey": "sk-abcdefghijk"}]}
+{"fn": "redactBindings", "args": [{"headers": {"authorization": "Bearer x"}, "url": "https://u:p@h.com/x", "status": 401}]}
+{"fn": "redactBindings", "args": [{"err": {"message": "connect ECONNREFUSED 127.0.0.1:5432", "code": "ECONNREFUSED"}, "retry": 2}]}
+{"fn": "redactBindings", "args": [{"job": "sync", "params": {"accessToken": "ya29.a0AfH6SMB", "refresh_token": "1//0g"}, "durationMs": 120.5}]}
+{"fn": "redactBindings", "args": [{"path": "/Users/alice/project", "messages": [{"role": "user", "content": "hi"}], "count": -1, "requested_max_tokens": 3.5}]}
